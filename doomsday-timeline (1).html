@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Road to Doomsday: Every MCU Film Before Avengers: Doomsday</title>
+<meta name="claude:search" content="An interactive fan timeline of every Marvel Cinematic Universe film, from Iron Man (2008) to Avengers: Doomsday (December 18, 2026). Visitors track which films they have watched, switch between release order and story order, filter by phase or must-watch films, and watch a countdown. It also has a rewatch guide, an MCU trivia quiz, fan theories about Doctor Doom, and a ticket giveaway. Dark green and brass styling with an original masked-villain illustration.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Cinzel:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d2118;--s:#123022;--s2:#1a4430;--line:#2a5a42;--brass:#d4a84b;--bone:#efe7d2;--mut:#a3bbad;--red:#d24a3a;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px)}
+body{margin:0;background:var(--bg);color:var(--bone);font:16px/1.6 Barlow,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+.hero{max-width:1040px;margin:0 auto;padding:56px 20px 36px;display:grid;gap:36px;background:radial-gradient(60% 80% at 80% 30%,rgba(63,166,120,.18),transparent 70%)}
+@media(min-width:820px){.hero{grid-template-columns:1.25fr .75fr;align-items:center}}
+h1{font:700 clamp(2.5rem,8vw,4.8rem)/1.02 Cinzel,Georgia,serif;margin:0 0 14px;text-shadow:0 0 40px rgba(95,185,138,.35);animation:rise 1.4s ease-out both}
+@keyframes rise{from{opacity:0;letter-spacing:.12em;filter:blur(6px)}to{opacity:1;letter-spacing:0;filter:none}}
+@media(prefers-reduced-motion:reduce){h1{animation:none}}
+.lede{max-width:46ch;color:var(--mut);font-size:1.1rem;margin:0 0 22px}
+.cd{display:flex;gap:18px;margin:0 0 22px}
+.cd div{min-width:58px}.cd b{display:block;font:700 2.1rem/1 Cinzel,serif;color:var(--brass)}.cd span{font-size:.85rem;color:var(--mut)}
+.now{font:700 1.5rem Cinzel,serif;color:var(--red)}
+.btn,.chip,.go{font:600 .95rem Barlow,sans-serif;color:var(--bone);background:transparent;border:1px solid var(--line);border-radius:999px;padding:7px 16px;cursor:pointer;text-decoration:none;display:inline-block}
+.btn:hover,.chip:hover{border-color:var(--brass)}
+.chip[aria-pressed=true]{background:var(--brass);color:#1a1405;border-color:var(--brass)}
+.dial{position:relative;width:min(260px,70vw);margin:0 auto}
+.dial svg{width:100%;display:block;transform:rotate(-90deg)}
+.dial circle{fill:none;stroke-width:10}
+#arc{stroke:var(--brass);stroke-linecap:round;stroke-dasharray:528;stroke-dashoffset:528;transition:stroke-dashoffset .8s ease}
+.dial div{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.dial b{font:700 2.6rem/1 Cinzel,serif}.dial span{color:var(--mut);font-size:.9rem;max-width:12ch}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-block:1px solid var(--line);padding:10px 16px}
+.bar>div{max-width:860px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bar input{flex:1 1 140px;min-width:0;background:var(--s);border:1px solid var(--line);border-radius:999px;padding:7px 14px;color:var(--bone);font:inherit}
+.sep{width:1px;height:22px;background:var(--line)}
+main{max-width:860px;margin:0 auto;padding:28px 16px 0}
+ol{list-style:none;margin:0;padding:0 0 0 44px;position:relative}
+ol::before{content:"";position:absolute;left:11px;top:0;bottom:0;width:2px;background:linear-gradient(var(--brass),var(--line) 55%,var(--red))}
+.ph{position:relative;margin:30px 0 12px;font:700 1.15rem Cinzel,serif;color:var(--c)}
+.ph::before,.node{content:"";position:absolute;left:-39px;width:14px;height:14px;border-radius:50%;background:var(--c);box-shadow:0 0 0 4px var(--bg)}
+.ph::before{top:5px;width:18px;height:18px;left:-41px}
+.film{position:relative;margin:0 0 10px}.node{top:20px}
+.card{display:flex;gap:12px;align-items:flex-start;background:var(--s);border-left:3px solid var(--c);border-radius:3px 10px 10px 3px;padding:12px 14px}
+.card.seen{background:var(--s2)}
+.card input{width:20px;height:20px;margin-top:3px;accent-color:var(--brass);flex:none}
+.sp{width:20px;flex:none}
+details{flex:1;min-width:0}
+summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 12px}
+summary::-webkit-details-marker{display:none}
+.yr{font:600 .95rem Cinzel,serif;color:var(--c)}.tt{font-weight:600;font-size:1.12rem}.star{color:var(--brass);font-size:.85rem}
+details p{margin:8px 0 10px;color:var(--mut);max-width:60ch}
+.lk{display:flex;gap:8px;flex-wrap:wrap}.lk a{padding:4px 12px;font-size:.88rem}
+.doom .card{border-left-color:var(--red);background:linear-gradient(90deg,rgba(210,74,58,.16),var(--s) 60%)}
+.doom .tt{font:700 1.35rem Cinzel,serif}
+.empty{padding:24px 0;color:var(--mut)}
+.box{max-width:860px;margin:44px auto 0;padding:26px 20px;background:var(--s);border-top:3px solid var(--brass)}
+.box h2{font:700 1.5rem Cinzel,serif;margin:0 0 8px}.box p{margin:0 0 14px;color:var(--mut);max-width:56ch}
+.box form{display:flex;gap:8px;flex-wrap:wrap}
+.box input{flex:1 1 200px;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 16px;color:var(--bone);font:inherit}
+.go{background:var(--brass);color:#1a1405;border-color:var(--brass)}
+footer{max-width:860px;margin:36px auto 0;padding:0 20px 48px;color:var(--mut);font-size:.88rem}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.box input[type=checkbox]{flex:none;width:18px;height:18px;padding:0;accent-color:var(--brass)}
+.box label{flex-basis:100%;display:flex;gap:10px;align-items:center;color:var(--mut);font-size:.9rem}
+#gw .qn{margin:12px 0 0;max-width:60ch}
+#gf[hidden]{display:none}
+.rt{display:grid;gap:14px;justify-items:center}
+.vil{margin:0;width:min(240px,62vw)}.vil svg{width:100%;display:block}
+.vil figcaption{text-align:center;color:var(--mut);font-size:.82rem;margin-top:4px}
+.rt .dial{width:min(190px,56vw);margin:0}
+.vil .eye{animation:fl 3s infinite}
+@keyframes fl{0%,48%,56%,100%{opacity:1}52%{opacity:.3}}
+@media(prefers-reduced-motion:reduce){.vil .eye{animation:none}}
+.guide{max-width:1040px;margin:0 auto;padding:0 20px 32px;display:grid;gap:12px}
+@media(min-width:720px){.guide{grid-template-columns:repeat(3,1fr)}}
+.path{text-align:left;background:var(--s);border:1px solid var(--line);border-radius:10px;padding:14px 16px;color:var(--bone);font:inherit;cursor:pointer}
+.path b{display:block;font:700 1.1rem Cinzel,serif;color:var(--brass)}.path span{color:var(--mut);font-size:.92rem}
+.path:hover{border-color:var(--brass)}
+.opt{display:block;width:100%;text-align:left;margin:0 0 8px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 14px;color:var(--bone);font:inherit;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--brass)}.opt.ok{border-color:#5fb98a;background:rgba(95,185,138,.18)}.opt.no{border-color:var(--red);background:rgba(210,74,58,.18)}
+.qn{color:var(--mut);font-size:.9rem;margin:0 0 6px}.qq{font:600 1.2rem Barlow,sans-serif;margin:0 0 14px}
+.th{padding:14px 0;border-top:1px solid var(--line)}.th h3{margin:0 0 4px;font-size:1.1rem}.th p{margin:0 0 10px}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div>
+    <h1>Avengers:<br>Doomsday</h1>
+    <p class="lede">Robert Downey Jr. returns as Victor von Doom, with the Russo brothers directing. Catch up on every MCU film first, then tick them off as you go.</p>
+    <div class="cd" id="cd" aria-live="off"></div>
+    <div class="row"><button class="btn" id="share">Share this timeline</button><a class="btn" href="#giveaway">Win tickets</a><a class="btn" href="#quiz">Take the quiz</a><a class="btn" href="#theories">Doom theories</a></div>
+  </div>
+  <div class="rt"><figure class="vil"><svg viewBox='0 0 240 280' role='img' aria-label='Original illustration of a cracked-mask villain with a crooked grin and glowing eyes'><defs><radialGradient id='gl' cx='50%' cy='45%' r='55%'><stop offset='0' stop-color='#d24a3a' stop-opacity='.45'/><stop offset='1' stop-color='#d24a3a' stop-opacity='0'/></radialGradient><linearGradient id='mk' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#e4dcc6'/><stop offset='1' stop-color='#a69f8c'/></linearGradient></defs><circle cx='120' cy='130' r='120' fill='url(#gl)'/><path d='M34 90L46 68L52 98Z' fill='#d4a84b' opacity='.8'/><path d='M200 70L212 96L196 104Z' fill='#d4a84b' opacity='.7'/><path d='M120 12C60 20 22 80 28 150C32 205 20 250 8 280L232 280C220 250 208 205 212 150C218 80 180 20 120 12Z' fill='#170d22' stroke='#4a2a63' stroke-width='3'/><path d='M78 58L88 14L104 50L120 4L136 50L152 14L162 58Z' fill='#d4a84b' stroke='#8a6a22' stroke-width='2'/><path d='M84 62L120 56L120 196L98 214L84 168Z' fill='url(#mk)'/><path d='M124 62L158 68L156 174L142 216L124 200Z' fill='url(#mk)'/><path d='M92 66L100 96L90 112L104 130' fill='none' stroke='#d24a3a' stroke-width='2.5' stroke-linecap='round'/><path d='M152 76L144 102L154 124' fill='none' stroke='#d24a3a' stroke-width='2.5' stroke-linecap='round'/><circle cx='102' cy='112' r='14' fill='#120a1a'/><circle class='eye' cx='104' cy='110' r='8' fill='#ff5a3c'/><circle cx='106' cy='108' r='2.5' fill='#fff'/><path d='M132 114L158 104L156 118L134 124Z' fill='#120a1a'/><path class='eye' d='M138 116L152 110L151 116L139 120Z' fill='#ff5a3c'/><path d='M123 132L117 160L126 158Z' fill='#120a1a'/><path d='M90 172L100 184L108 170L116 186L124 172L132 186L140 172L148 184L154 174L152 192L142 202L98 202L90 190Z' fill='#120a1a' stroke='#d24a3a' stroke-width='2'/></svg><figcaption>The Hollow Sovereign: original fan art, not official Marvel art.</figcaption></figure>
+  <div class="dial" role="img" aria-label="Your Doomsday readiness">
+    <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="84" stroke="#2a5a42"/><circle id="arc" cx="100" cy="100" r="84"/></svg>
+    <div><b id="cnt">0/37</b><span>films watched before Doomsday</span></div>
+  </div></div>
+</header>
+
+<section class="guide" aria-label="Rewatch guide">
+  <button class="path" data-path="sprint"><b>Weekend sprint</b><span>Seven films that matter most, then Doomsday.</span></button>
+  <button class="path" data-path="must"><b>Full prep</b><span>Every starred must-watch film, in release order.</span></button>
+  <button class="path" data-path="all"><b>The whole saga</b><span>Every film from Iron Man onward.</span></button>
+</section>
+<nav class="bar" aria-label="Timeline controls"><div>
+  <button class="chip" data-o="release" aria-pressed="true">Release order</button>
+  <button class="chip" data-o="story" aria-pressed="false">Story order</button>
+  <span class="sep"></span>
+  <button class="chip" data-p="all" aria-pressed="true">All</button>
+  <button class="chip" data-p="1" aria-pressed="false">Ph 1</button>
+  <button class="chip" data-p="2" aria-pressed="false">Ph 2</button>
+  <button class="chip" data-p="3" aria-pressed="false">Ph 3</button>
+  <button class="chip" data-p="4" aria-pressed="false">Ph 4</button>
+  <button class="chip" data-p="5" aria-pressed="false">Ph 5</button>
+  <button class="chip" data-p="6" aria-pressed="false">Ph 6</button>
+  <span class="sep"></span>
+  <button class="chip" id="must" aria-pressed="false">Must-watch only</button>
+  <input id="q" type="search" placeholder="Search films" aria-label="Search films">
+</div></nav>
+
+<main>
+  <ol id="tl"></ol>
+  <section class="box" id="giveaway"><h2>Win tickets and meet Doctor Doom</h2><div id="gw"></div></section>
+  <section class="box" id="quiz"><h2>MCU trivia: Doomsday edition</h2><div id="qz"></div></section>
+  <section class="box" id="theories"><h2>Doom theories</h2><p>Fan speculation written before opening day. Marvel has not confirmed any of it, and the film may prove it wrong. Pick a side on each.</p><div id="th"></div></section>
+  <section class="box" id="mon" hidden></section>
+</main>
+<footer>Fan-made site, not affiliated with Marvel Studios or Disney. Story order is approximate. As an Amazon Associate I earn from qualifying purchases. Merch links may be affiliate links, which support this site at no extra cost to you. Your watched list is saved only in this browser.</footer>
+
+<script>
+const CONFIG={
+  amazonTag:"erashift-21",            // your Amazon Associates tag, e.g. "mysite-21"
+  amazonDomain:"amazon.in",
+  newsletterUrl:"",        // form action URL from Mailchimp, Buttondown, ConvertKit, etc.
+  newsletterField:"email", // the email field name that service expects (Mailchimp uses EMAIL)
+  giveawayUrl:"",          // form link that collects entries (Google Forms, Formspree, Mailchimp, etc.)
+  giveawayField:"email",    // the email field name that form expects
+  giveawayStarts:"2026-12-18",
+  giveawayEmail:"",          // where entries are emailed (free, via FormSubmit)
+  giveawayWinnersOn:"2027-01-01",
+  giveawayEnds:"2026-12-31",          // last entry date, e.g. "2027-01-15"
+  giveawayWinners:5,
+  giveawayPrize:"a free movie ticket and a meet-up with a Doctor Doom cosplayer",
+  giveawayRulesUrl:"",      // optional link to your full rules
+  sponsorEmail:""          // shows an "advertise here" line when set
+};
+const F=[
+["Iron Man",2008,1,"Tony Stark builds the first armor and launches the whole MCU.",1],
+["The Incredible Hulk",2008,1,"Bruce Banner is on the run, and the Hulk joins the universe."],
+["Iron Man 2",2010,1,"Tony fights Ivan Vanko while S.H.I.E.L.D. closes in, and Black Widow debuts."],
+["Thor",2011,1,"Thor is exiled to Earth, and Loki’s rise begins."],
+["Captain America: The First Avenger",2011,1,"Steve Rogers becomes Captain America in WWII and ends up frozen in ice.",1],
+["The Avengers",2012,1,"Earth’s heroes unite for the first time against Loki and the Chitauri.",1],
+["Iron Man 3",2013,2,"Tony faces the Mandarin and his own trauma after the Battle of New York."],
+["Thor: The Dark World",2013,2,"The Aether, an Infinity Stone, resurfaces as Thor battles Malekith."],
+["Captain America: The Winter Soldier",2014,2,"S.H.I.E.L.D. falls, and Bucky returns as the Winter Soldier."],
+["Guardians of the Galaxy",2014,2,"A crew of outlaws grabs an Infinity Stone and saves Xandar."],
+["Avengers: Age of Ultron",2015,2,"Ultron attacks, the Vision is born, and the team begins to fracture."],
+["Ant-Man",2015,2,"Scott Lang takes up the suit and the Pym legacy."],
+["Captain America: Civil War",2016,3,"The Sokovia Accords split the Avengers, and Spider-Man and Black Panther arrive.",1],
+["Doctor Strange",2016,3,"Stephen Strange learns magic and becomes Earth’s Sorcerer Supreme.",1],
+["Guardians of the Galaxy Vol. 2",2017,3,"Star-Lord meets his father, Ego, and the Guardians become a family."],
+["Spider-Man: Homecoming",2017,3,"Peter Parker joins the MCU with Tony Stark as his mentor."],
+["Thor: Ragnarok",2017,3,"Thor loses Asgard, gains new allies, and reunites with the Hulk."],
+["Black Panther",2018,3,"T’Challa takes the throne of Wakanda and faces Killmonger.",1],
+["Avengers: Infinity War",2018,3,"Thanos collects the Infinity Stones, and the Snap wipes out half of all life.",1],
+["Ant-Man and the Wasp",2018,3,"Scott is stranded in the Quantum Realm as the Snap hits."],
+["Captain Marvel",2019,3,"Carol Danvers becomes one of Earth’s mightiest heroes in the 1990s.",1],
+["Avengers: Endgame",2019,3,"The Avengers undo the Snap, and Tony Stark makes the ultimate sacrifice.",1],
+["Spider-Man: Far From Home",2019,3,"Peter faces Mysterio in a world adjusting to the Blip."],
+["Black Widow",2021,4,"Natasha Romanoff confronts her past, and Yelena steps forward."],
+["Shang-Chi and the Legend of the Ten Rings",2021,4,"Shang-Chi faces his father and the Ten Rings."],
+["Eternals",2021,4,"Immortal heroes uncover the Celestials’ plan for Earth."],
+["Spider-Man: No Way Home",2021,4,"A broken spell tears the multiverse open.",1],
+["Doctor Strange in the Multiverse of Madness",2022,4,"Strange meets America Chavez, and the Scarlet Witch turns dark.",1],
+["Thor: Love and Thunder",2022,4,"Thor faces Gorr the God Butcher."],
+["Black Panther: Wakanda Forever",2022,4,"Wakanda mourns T’Challa and faces Namor and Talokan.",1],
+["Ant-Man and the Wasp: Quantumania",2023,5,"Kang the Conqueror arrives as the next big multiverse threat.",1],
+["Guardians of the Galaxy Vol. 3",2023,5,"The Guardians’ saga closes with Rocket’s origin story."],
+["The Marvels",2023,5,"Carol, Monica, and Kamala swap places as their powers tangle."],
+["Deadpool & Wolverine",2024,5,"The TVA drafts Deadpool, and Wolverine joins the MCU.",1],
+["Captain America: Brave New World",2025,5,"Sam Wilson steps up as Captain America against Red Hulk."],
+["Thunderbolts*",2025,5,"A team of antiheroes is reborn as the New Avengers.",1],
+["The Fantastic Four: First Steps",2025,6,"Marvel’s first family arrives on its own Earth, and Doom makes a brief appearance.",1],
+["Avengers: Doomsday",2026,6,"The Avengers unite against Doctor Doom. In theaters December 18, 2026.",1],
+["Avengers: Secret Wars",2027,6,"The planned follow-up to Doomsday, due December 2027."]
+];
+const STORY=[4,20,0,2,1,3,5,7,6,8,9,14,10,11,12,23,17,15,13,16,19,18,21,22,24,25,26,27,29,28,30,31,32,33,34,35,36,37,38];
+const COL={1:"#d4a84b",2:"#c98b3c",3:"#e6c67f",4:"#5fb98a",5:"#3fa6a6",6:"#d24a3a"};
+const PH={1:"Phase 1: Assembling",2:"Phase 2: Expanding",3:"Phase 3: The Infinity War",4:"Phase 4: The multiverse opens",5:"Phase 5: Cracks in reality",6:"Phase 6: Doomsday"};
+const PREP=37;
+let seen=new Set(),order="release",phase="all",must=false,sprint=false,q="";
+const SPRINT=[5,18,21,27,33,35,36,37];
+try{seen=new Set(JSON.parse(localStorage.getItem("road-to-doomsday")||"[]"))}catch(e){}
+const $=s=>document.querySelector(s);
+const enc=encodeURIComponent;
+const amz=t=>"https://www."+CONFIG.amazonDomain+"/s?k="+enc(t+" marvel")+(CONFIG.amazonTag?"&tag="+enc(CONFIG.amazonTag):"");
+
+function progress(){
+  const n=[...seen].filter(i=>i<PREP).length;
+  $("#cnt").textContent=n+"/"+PREP;
+  $("#arc").style.strokeDashoffset=528*(1-n/PREP);
+}
+function render(){
+  let idx=order==="release"?F.map((_,i)=>i):STORY.slice(),h="",last=0;
+  idx=idx.filter(i=>{const f=F[i];return(phase==="all"||f[2]==phase)&&(!must||f[4])&&(!sprint||SPRINT.includes(i))&&(!q||f[0].toLowerCase().includes(q))});
+  idx.forEach(i=>{
+    const f=F[i],on=seen.has(i);
+    if(order==="release"&&f[2]!==last){last=f[2];h+=`<li class="ph" style="--c:${COL[last]}">${PH[last]}</li>`}
+    const lead=order==="story"?"#"+(STORY.indexOf(i)+1):f[1];
+    h+=`<li class="film${i===37?" doom":""}" style="--c:${COL[f[2]]}"><span class="node"></span><div class="card${on?" seen":""}">`
+     +(i<PREP?`<input type="checkbox" data-i="${i}" aria-label="Mark ${f[0]} as watched"${on?" checked":""}>`:`<span class="sp"></span>`)
+     +`<details><summary><span class="yr">${lead}</span><span class="tt">${f[0]}</span>${f[4]?'<span class="star">★ Must-watch</span>':""}</summary><p>${f[3]}</p>`
+     +`<div class="lk"><a class="btn" target="_blank" rel="noopener sponsored" href="https://www.justwatch.com/search?q=${enc(f[0])}">Where to watch</a>`
+     +`<a class="btn" target="_blank" rel="noopener sponsored" href="${amz(f[0])}">Shop collectibles (affiliate)</a></div></details></div></li>`;
+  });
+  $("#tl").innerHTML=h||'<li class="empty">No films match. Clear the search or filters.</li>';
+}
+$("#tl").addEventListener("change",e=>{
+  const i=+e.target.dataset.i;if(isNaN(i))return;
+  e.target.checked?seen.add(i):seen.delete(i);
+  e.target.closest(".card").classList.toggle("seen",e.target.checked);
+  try{localStorage.setItem("road-to-doomsday",JSON.stringify([...seen]))}catch(x){}
+  progress();
+});
+document.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{order=b.dataset.o;document.querySelectorAll("[data-o]").forEach(x=>x.setAttribute("aria-pressed",x===b));render()});
+document.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{phase=b.dataset.p;document.querySelectorAll("[data-p]").forEach(x=>x.setAttribute("aria-pressed",x===b));render()});
+$("#must").onclick=e=>{must=!must;sprint=false;e.target.setAttribute("aria-pressed",must);render()};
+$("#q").oninput=e=>{q=e.target.value.trim().toLowerCase();render()};
+$("#share").onclick=async()=>{
+  const d={title:"Road to Avengers: Doomsday",text:"Every MCU film before Doomsday, with a watch tracker.",url:location.href};
+  try{if(navigator.share){await navigator.share(d)}else{await navigator.clipboard.writeText(d.url);$("#share").textContent="Link copied"}}catch(e){}
+};
+const T=new Date(2026,11,18,0,0,0).getTime();
+function tick(){
+  const d=T-Date.now();
+  if(d<=0){$("#cd").innerHTML='<span class="now">In theaters now</span>';return}
+  const v=[[Math.floor(d/864e5),"days"],[Math.floor(d%864e5/36e5),"hours"],[Math.floor(d%36e5/6e4),"minutes"],[Math.floor(d%6e4/1e3),"seconds"]];
+  $("#cd").innerHTML=v.map(x=>`<div><b>${String(x[0]).padStart(2,"0")}</b><span>${x[1]}</span></div>`).join("");
+}
+tick();setInterval(tick,1000);
+(function(){
+  let h="";
+  if(CONFIG.newsletterUrl)h+=`<h2>Doomsday Dispatch</h2><p>Release news, theory breakdowns, and what to rewatch before Secret Wars. One email, no spam.</p><form method="post" action="${CONFIG.newsletterUrl}" target="_blank"><input type="email" name="${CONFIG.newsletterField}" placeholder="you@example.com" required aria-label="Email address"><button class="go" type="submit">Join the list</button></form>`;
+  if(CONFIG.sponsorEmail)h+=`<p style="margin-top:14px">Want your brand in front of MCU fans? <a style="color:var(--brass)" href="mailto:${CONFIG.sponsorEmail}">Advertise here</a>.</p>`;
+  if(h){const m=$("#mon");m.innerHTML=h;m.hidden=false}
+})();
+document.querySelectorAll("[data-path]").forEach(b=>b.onclick=()=>{
+  const p=b.dataset.path;sprint=p==="sprint";must=p==="must";order="release";phase="all";q="";$("#q").value="";
+  $("#must").setAttribute("aria-pressed",must);
+  document.querySelectorAll("[data-p]").forEach(x=>x.setAttribute("aria-pressed",x.dataset.p==="all"));
+  document.querySelectorAll("[data-o]").forEach(x=>x.setAttribute("aria-pressed",x.dataset.o==="release"));
+  render();$("#tl").scrollIntoView({behavior:"smooth"});
+});
+const QZ=[
+["Which film first shows Thanos, in a mid-credits scene?",["Iron Man","The Avengers","Thor: The Dark World","Guardians of the Galaxy"],1],
+["Which Infinity Stone powers Loki’s scepter?",["Mind Stone","Space Stone","Soul Stone","Time Stone"],0],
+["Which organization recruits Deadpool in Deadpool & Wolverine?",["S.H.I.E.L.D.","The TVA","Hydra","The Ten Rings"],1],
+["Who plays Victor von Doom in Avengers: Doomsday?",["Chris Evans","Jonathan Majors","Robert Downey Jr.","Pedro Pascal"],2],
+["Which film features the Snap that wipes out half of all life?",["Avengers: Endgame","Avengers: Infinity War","Captain Marvel","Black Panther"],1],
+["Which film brought Kang the Conqueror to cinemas?",["Ant-Man and the Wasp: Quantumania","The Marvels","Eternals","Black Widow"],0]
+];
+let qi=0,score=0,best=0;
+try{best=+localStorage.getItem("rtd-best")||0}catch(e){}
+function quiz(){
+  const el=$("#qz");
+  if(qi>=QZ.length){
+    try{best=Math.max(best,score);localStorage.setItem("rtd-best",best)}catch(e){}
+    const r=score<3?"Bystander in Sokovia":score<5?"New Avenger":score<6?"Avengers veteran":"Ready for Doomsday";
+    el.innerHTML=`<p class="qq">You scored ${score} out of ${QZ.length}: ${r}.</p><p>Best score on this device: ${best} out of ${QZ.length}.</p><div class="row"><button class="go" id="again">Play again</button><button class="btn" id="shq">Share my score</button></div>`;
+    $("#again").onclick=()=>{qi=0;score=0;quiz()};
+    $("#shq").onclick=async e=>{
+      const t="I scored "+score+"/"+QZ.length+" on the Road to Doomsday MCU quiz ("+r+"). Can you beat me?";
+      try{if(navigator.share){await navigator.share({text:t,url:location.href})}else{await navigator.clipboard.writeText(t+" "+location.href);e.target.textContent="Copied"}}catch(x){}
+    };
+    return;
+  }
+  const [t,o,a]=QZ[qi];
+  el.innerHTML=`<p class="qn">Question ${qi+1} of ${QZ.length}</p><p class="qq">${t}</p>`+o.map((x,j)=>`<button class="opt" data-j="${j}">${x}</button>`).join("")+`<p id="fb" class="qn" aria-live="polite"></p>`;
+  el.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{
+    const j=+b.dataset.j;if(j===a)score++;
+    el.querySelectorAll(".opt").forEach((x,k)=>{x.disabled=true;x.classList.toggle("ok",k===a);if(k===j&&j!==a)x.classList.add("no")});
+    $("#fb").innerHTML=(j===a?"Correct. ":"Not quite. ")+'<button class="btn" id="nx">'+(qi+1<QZ.length?"Next question":"See my score")+"</button>";
+    $("#nx").focus();
+    $("#nx").onclick=()=>{qi++;quiz()};
+  });
+}
+const TH=[
+["Doom is a Stark variant","Robert Downey Jr. played Tony Stark for over a decade, so some fans think Doom is a Stark from another universe. Marvel has not said so."],
+["Steve Rogers comes back","Some reports say Chris Evans is part of the cast. Marvel has not officially announced it."],
+["Doom’s plan starts on the Fantastic Four’s Earth","Doom made a brief appearance in The Fantastic Four: First Steps, and a teaser card said the Fantastic Four will return in Doomsday. Some fans think his plan begins on their Earth."],
+["Doomsday ends on a cliffhanger","Secret Wars is due December 2027, so some fans expect Doomsday to leave the biggest questions open."]
+];
+let V={};
+try{V=JSON.parse(localStorage.getItem("rtd-votes")||"{}")}catch(e){}
+$("#th").innerHTML=TH.map((t,i)=>`<div class="th"><h3>${t[0]}</h3><p>${t[1]}</p><div class="row"><button class="chip" data-v="${i}y" aria-pressed="${V[i]==="y"}">I believe it</button><button class="chip" data-v="${i}n" aria-pressed="${V[i]==="n"}">I doubt it</button></div></div>`).join("");
+$("#th").onclick=e=>{
+  const b=e.target.closest("[data-v]");if(!b)return;
+  const i=b.dataset.v.slice(0,-1),v=b.dataset.v.slice(-1);
+  V[i]=V[i]===v?null:v;
+  try{localStorage.setItem("rtd-votes",JSON.stringify(V))}catch(x){}
+  b.parentElement.querySelectorAll("[data-v]").forEach(x=>x.setAttribute("aria-pressed",V[i]===x.dataset.v.slice(-1)));
+};
+quiz();
+(function(){
+  const C=CONFIG,n=C.giveawayWinners||5;
+  const IST="+05:30",st=new Date(C.giveawayStarts+"T00:00:00"+IST),end=new Date(C.giveawayEnds+"T23:59:59"+IST),now=Date.now();
+  const dest=C.giveawayEmail?"https://formsubmit.co/"+C.giveawayEmail:C.giveawayUrl;
+  const over=end.getTime()<now,early=st.getTime()>now;
+  const fd=d=>d.toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric",timeZone:"Asia/Kolkata"});
+  const nice=fd(end),wn=fd(new Date(C.giveawayWinnersOn+"T00:00:00"+IST));
+  let h=`<p>${n} winners will each get ${C.giveawayPrize}. Entering also adds you to the Doomsday Dispatch email list.</p><p class="qn" style="margin:0 0 12px">Entries run from ${fd(st)} to ${nice}. Winners are announced on ${wn}.</p>`;
+  if(over)h+=`<p><b>Entries are closed.</b> Winners are drawn at random and announced on ${wn}. Winners are contacted by email.</p>`;
+  else if(early)h+=`<p><b>Entries open on ${fd(st)}.</b> You can share now, and your shares will count.</p><div id="gate"></div>`;
+  else if(!dest)h+=`<p><b>Entries open soon.</b> Check back here.</p><div id="gate"></div>`;
+  else h+=`<div id="gate"></div><form id="gf" hidden method="post" action="${dest}" target="_blank"><input type="hidden" name="_subject" value="Doomsday giveaway entry"><input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off"><input type="hidden" name="shares_confirmed" value=""><input name="name" placeholder="Your name" required aria-label="Your name"><input type="email" name="${C.giveawayField}" placeholder="you@example.com" required aria-label="Email address"><label><input type="checkbox" required> I am 18 or older, I accept the rules below, and I agree to receive emails.</label><button class="go" type="submit">Enter the draw</button></form>`+(end?`<p class="qn">Entries close ${nice} at 11:59 PM India Standard Time.</p>`:"");
+  h+=`<p class="qn">No purchase necessary. To enter, share this page with 5 friends. ${n} winners are drawn at random from valid entries (one entry per person) on ${wn} and contacted by email. Open to adults aged 18 and over, where local law allows. This giveaway is not sponsored by or affiliated with Marvel Studios, Disney, or Robert Downey Jr.`+(C.giveawayRulesUrl?` <a style="color:var(--brass)" href="${C.giveawayRulesUrl}" target="_blank" rel="noopener">Read the full rules</a>.`:"")+`</p>`;
+  $("#gw").innerHTML=h;
+  const gate=$("#gate");
+  if(gate){
+    let sh=0;try{sh=+localStorage.getItem("rtd-shares")||0}catch(e){}
+    const NEED=5;
+    const draw=()=>{
+      const done=sh>=NEED;
+      const f=$("#gf");if(f){f.hidden=!done;const s=f.querySelector("[name=shares_confirmed]");if(s)s.value=Math.min(sh,NEED)+" of "+NEED+" share taps (self-reported)"}
+      gate.innerHTML=`<p><b>${done?"Share confirmed: "+NEED+" of "+NEED+" ✓":"Step 1: share with "+NEED+" friends."}</b> ${done?(f?"Your entry is unlocked. Fill in the form below.":"Your shares are saved on this device."):"Each tap counts one share, so send it to a different person each time. You have shared "+sh+" of "+NEED+"."}</p><div class="row"><button class="go" id="gs">${done?"Share again":"Share with a friend"}</button></div>`;
+      $("#gs").onclick=async()=>{
+        const t="I’m counting down to Avengers: Doomsday. Every MCU film, a quiz, and a ticket giveaway:";
+        let ok=false;
+        try{if(navigator.share){await navigator.share({text:t,url:location.href});ok=true}else{window.open("https://wa.me/?text="+enc(t+" "+location.href),"_blank","noopener");ok=true}}catch(e){}
+        if(ok){if(sh<NEED)sh++;try{localStorage.setItem("rtd-shares",sh)}catch(e){}draw();$("#gs").focus()}
+      };
+    };
+    draw();
+  }
+})();
+render();progress();
+</script>
+</body>
+</html>
